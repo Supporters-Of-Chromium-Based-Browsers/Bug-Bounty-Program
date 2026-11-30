@@ -147,10 +147,10 @@ Please follow the instructions below carefully. Failure to do so could result in
 1. Find a Chromium issue (a.k.a. “bug”) through one of the pre-approved hotlists, and get the bug assigned to yourself (*). This is a signal that you are unblocked to start fixing the bug.
     * The available issues on any of the hotlists can be seen in [this dashboard](https://issues.chromium.org/dashboard/1072778)
     * The individual hotlists are: [BugBounty-Large ](https://issues.chromium.org/hotlists/6777190), [BugBounty-Medium](https://issues.chromium.org/hotlists/6779906), [BugBounty-Small](https://issues.chromium.org/hotlists/6779907)
-2. File a GitHub issue in our [bug bounty repo ](https://github.com/Supporters-Of-Chromium-Based-Browsers/Bug-Bounty-Program)tracking the Chromium bug. You must include a link to the Chromium bug. (Note: contributions must be publicly accessible without requiring login or account creation.)
-3. Comment on the Chromium bug linking to the GitHub issue (this is used to verify that the same person owns both).
-4. Fix the bug. Please make sure that you follow all steps detailed earlier, including ensuring that your fix has been fully tested, released for at least 2 weeks in a stable version of a Chromium browser, and no regression issues have been filed, as we do not review work that is still in progress.
-5. Add a label or comment to the GitHub issue indicating that you believe all conditions have been met and you are eligible for payment.
+2. Fix the bug: get your fix fully tested, fully reviewed, landed, and the Chromium bug marked Fixed.
+3. Once the Chromium bug has been marked Fixed, file a GitHub issue in our [bug bounty repo ](https://github.com/Supporters-Of-Chromium-Based-Browsers/Bug-Bounty-Program)tracking the Chromium bug. You must include a link to the Chromium bug. (Note: contributions must be publicly accessible without requiring login or account creation.) Please do not file the GitHub issue earlier: a fix can stall or be abandoned for many reasons before the bug is Fixed, and early filings make it hard to track what is actually in the program.
+4. Comment on the Chromium bug linking to the GitHub issue (this is used to verify that the same person owns both).
+5. Once the fix has been released for at least 2 weeks in a stable version of a Chromium browser and no regression issues have been filed, add a label or comment to the GitHub issue indicating that you believe all conditions have been met and you are eligible for payment. We do not review payment claims for work that is still in progress.
 
 (*) This could be by commenting on the bug asking to own it, or via email with the code owners if you know their email. If you have commented or emailed and have not heard back in more than a week, you may email [bugbounty@socbb.org](mailto:bugbounty@socbb.org) for assistance.
 
