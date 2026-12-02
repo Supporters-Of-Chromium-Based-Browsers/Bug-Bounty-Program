@@ -189,7 +189,7 @@ To ensure the fairness and health of the Bug Bounty program, the Steering Commit
 
 * **Communication First (No "Going Dark"):** If a contributor is blocked (e.g., waiting for a reviewer or a spec decision), they must leave a comment on the bug to flag the delay and prevent it from appearing stagnant during the monthly audit. \
 To remain exempt from a hard removal, the contributor must provide a rough ETA for when they expect to be unblocked, demonstrate active effort to resolve the blocker, and continue to update the bug with their latest status **at least every 2 weeks**. Leaving a single comment and then going silent for a month or longer will still result in the bug being unassigned.
-* **Encouraging Takeovers:** After two weeks of visible inactivity, any community member is encouraged to comment on a bug and politely ask to take it over. We recommend a 24-hour waiting period after the comment before re-assigning it to oneself to allow the original owner to respond.
+* **Encouraging Takeovers:** After two weeks of visible inactivity, any community member is encouraged to comment on a bug and politely ask to take it over. Please wait 3 days after the comment before re-assigning the bug to oneself, to allow the original owner to respond.
 * **Edit Bug Access:** To level the playing field for non-committers, the program now explicitly links to the Chromium Edit Bug Access criteria. Contributors who have landed several non-trivial patches are encouraged to apply for these privileges to manage their own assignments. You can review the criteria here:[ Chromium Issue Tracking - Get Edit Bug Access](https://www.chromium.org/getting-involved/issue-tracking/#get-edit-bug-access).
 
 
